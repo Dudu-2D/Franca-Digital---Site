@@ -1,0 +1,37 @@
+body{
+/* background-color: rgb(214, 209, 209); */
+background-image: url("https://www.gifcen.com/wp-content/uploads/2022/11/cristiano-ronaldo-gif-7.gif");
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-size: cover;
+
+font-family: "Caprasimo", serif;
+}
+
+h1{
+    color:rgb(207, 207, 228)
+}
+p {
+    color: rgb(197, 210, 221);
+    font-size:40px;
+}
+img{
+    width: 500px;
+height: 500px;
+}
+.caixa{
+    background:beige;
+    width:300px;
+    border: 20px ridge rgb(37, 8, 8) ;
+}
+.sem{
+    padding: 0;
+}
+
+.com_padding {
+    padding: 15px;
+}
+
+.com_margin {
+    margin-bottom:60px;
+}
